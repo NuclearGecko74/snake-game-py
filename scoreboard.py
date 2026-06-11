@@ -16,6 +16,7 @@ class Scoreboard(Turtle):
     def update_scoreboard(self):
         text = f"Score: {self.score}"
         font_score = ('Arial', 20, 'normal')
+
         self.clear()
         self.write(text, align='center', font=font_score)
 

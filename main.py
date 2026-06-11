@@ -26,11 +26,11 @@ screen.onkey(key="d", fun=snake.right)
 
 # Game Loop
 speed = 0.11
-while True:
-    snake.move()
-
+while not snake.game_over():
     screen.update()
     time.sleep(speed)
+
+    snake.move()
 
     # Check collision with food
     if snake.head.distance(food) < 15:
@@ -38,5 +38,4 @@ while True:
         snake.add_segment()
         scoreboard.increase_score()
 
-# Exit on click might never execute lol
 screen.exitonclick()
