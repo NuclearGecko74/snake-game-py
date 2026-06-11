@@ -12,6 +12,7 @@ class Food(Turtle):
 
         self.refresh()
 
+    # Teleport food to a random location
     def refresh(self):
         random_x = randint(-280, 280)
         random_y = randint(-280, 280)
